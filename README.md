@@ -1,9 +1,21 @@
 # domain-recon
 
+<p>
+  <a href="https://pypi.org/project/domain-recon/"><img src="https://img.shields.io/pypi/v/domain-recon?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/domain-recon/"><img src="https://img.shields.io/pypi/pyversions/domain-recon?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://github.com/byx051/domain-recon/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/domain-recon/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
+  <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
+  <img src="https://img.shields.io/github/license/byx051/domain-recon?style=flat-square&labelColor=000&color=222" alt="license">
+</p>
+
 passive recon for a domain in one command. no api keys, no dependencies, just python 3.9+.
 
+```bash
+pip install domain-recon
 ```
-$ python recon.py example.com
+
+```
+$ domain-recon example.com
 
 domain-recon > example.com
 
@@ -45,9 +57,9 @@ all five run in parallel, so a full scan usually takes a few seconds.
 ## usage
 
 ```bash
-python recon.py example.com
-python recon.py example.com --json > report.json
-python recon.py example.com --limit 100
+domain-recon example.com
+domain-recon example.com --json > report.json
+domain-recon example.com --limit 100
 ```
 
 ## notes
